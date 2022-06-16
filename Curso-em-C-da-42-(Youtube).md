@@ -39,7 +39,7 @@ PALAVRAS CHAVES<br>
 
 PONTEIROS<br>
 <a href="https://www.youtube.com/watch?v=iooNvEbpqsQ&list=PLVQYiy6xNUxytsXWxZx6odBJMbRktIHTs&index=1">Introdução</a><br>
-<a href="Atribuição https://www.youtube.com/watch?v=B1pPi0d0uZc&list=PLVQYiy6xNUxytsXWxZx6odBJMbRktIHTs&index=2 
+<a href="https://www.youtube.com/watch?v=B1pPi0d0uZc&list=PLVQYiy6xNUxytsXWxZx6odBJMbRktIHTs&index=2">Atribuição</a><br>
 <a href="https://www.youtube.com/watch?v=4EWDazdBW78&list=PLVQYiy6xNUxytsXWxZx6odBJMbRktIHTs&index=3">Desreferenciamento</a><br>
 <a href="https://www.youtube.com/watch?v=bKuGUoKv8Oo&list=PLVQYiy6xNUxytsXWxZx6odBJMbRktIHTs&index=4">Aritmética dos Ponteiros</a><br>
 <a href="https://www.youtube.com/watch?v=YNu26XdEJDs&list=PLVQYiy6xNUxytsXWxZx6odBJMbRktIHTs&index=5">As Tabelas</a><br>
@@ -54,11 +54,11 @@ MAIN<br>
 
 PRÉ PROCESSADOR<br>
 <a href="https://www.youtube.com/watch?v=sSQj8is6ODo&list=PLVQYiy6xNUxxMI_GiGGb2hxMcd3IwNYRy&index=1">Compilação</a><br>
-<a href="#include https://www.youtube.com/watch?v=1VwZ4aI8rUk&list=PLVQYiy6xNUxxMI_GiGGb2hxMcd3IwNYRy&index=2<br>
-<a href="#define https://www.youtube.com/watch?v=bQPG2j_qalQ&list=PLVQYiy6xNUxxMI_GiGGb2hxMcd3IwNYRy&index=3<br>
-<a href="#define avec variables https://www.youtube.com/watch?v=hTngug_uHpw&list=PLVQYiy6xNUxxMI_GiGGb2hxMcd3IwNYRy&index=4<br>
-<a href="#if, #else, #elif et #endif https://www.youtube.com/watch?v=vhd-wn-YEUg&list=PLVQYiy6xNUxxMI_GiGGb2hxMcd3IwNYRy&index=5<br>
-<a href="#ifdef et #ifndef https://www.youtube.com/watch?v=rdQonyCQH6I&list=PLVQYiy6xNUxxMI_GiGGb2hxMcd3IwNYRy&index=6<br>
+<a href="https://www.youtube.com/watch?v=1VwZ4aI8rUk&list=PLVQYiy6xNUxxMI_GiGGb2hxMcd3IwNYRy&index=2">#include</a><br>
+<a href="https://www.youtube.com/watch?v=bQPG2j_qalQ&list=PLVQYiy6xNUxxMI_GiGGb2hxMcd3IwNYRy&index=3">#define</a><br>
+<a href="https://www.youtube.com/watch?v=hTngug_uHpw&list=PLVQYiy6xNUxxMI_GiGGb2hxMcd3IwNYRy&index=4">#define avec variables</a><br>
+<a href="https://www.youtube.com/watch?v=vhd-wn-YEUg&list=PLVQYiy6xNUxxMI_GiGGb2hxMcd3IwNYRy&index=5">#if, #else, #elif et #endif</a><br>
+<a href="https://www.youtube.com/watch?v=rdQonyCQH6I&list=PLVQYiy6xNUxxMI_GiGGb2hxMcd3IwNYRy&index=6">#ifdef et #ifndef</a><br>
 
 ESTRUTURAS DE DADOS<br>
 <a href="https://www.youtube.com/watch?v=7LuqP4zbb1A&list=PLVQYiy6xNUxxMI_GiGGb2hxMcd3IwNYRy&index=7">Typedef</a><br>
