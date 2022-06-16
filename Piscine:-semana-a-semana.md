@@ -9,5 +9,5 @@
 # SEMANA 3: C05, C07, C08, C09
 - Tente melhorar suas habilidades de código e seus algoritmos.<br>
 
-# SEMANA 4: C11<
+# SEMANA 4: C11
 - Evite fazer o rush02, BSQ e C10, é melhor validar os dias anteriores com 100% e se preparar para o exame final.<br>
