@@ -1,7 +1,7 @@
 EXAMES RESOLVIDOS PISCINE 42
 
---------------------------------
-### 0 aff_a
+
+# 0 aff_a
 ARQUIVOS ESPERADOS: aff_a.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -46,8 +46,8 @@ int	main(int argc, char **argv)
 }</code></pre>
 
 
---------------------------------
-### 0 ft_countdown
+
+# 0 ft_countdown
 ARQUIVOS ESPERADOS: ft_countdown.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -80,8 +80,8 @@ int	main(void)
 }</code></pre>
 
 
---------------------------------
-### 0 ft_print_numbers
+
+# 0 ft_print_numbers
 ARQUIVOS ESPERADOS: ft_print_numbers.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -111,8 +111,8 @@ void	ft_print_numbers(void)
 }</code></pre>
 
 
---------------------------------
-### 0 hello
+
+# 0 hello
 ARQUIVOS ESPERADOS: hello.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -139,8 +139,8 @@ int	main(void)
 }</code></pre>
 
 
---------------------------------
-### 0 maff_alpha
+
+# 0 maff_alpha
 ARQUIVOS ESPERADOS: maff_alpha.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -180,8 +180,8 @@ int	main(void)
 }</code></pre>
 
 
---------------------------------
-### 0 aff_first_param
+
+# 0 aff_first_param
 ARQUIVOS ESPERADOS: aff_first_param.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -214,8 +214,8 @@ int	main(int argc, char **argv)
 }</code></pre>
 
 
---------------------------------
-### 0 aff_last_param
+
+# 0 aff_last_param
 ARQUIVOS ESPERADOS: aff_last_param.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -248,8 +248,8 @@ int	main(int argc, char **argv)
 }</code></pre>
 
 
---------------------------------
-### 0 maff_revalpha
+
+# 0 maff_revalpha
 ARQUIVOS ESPERADOS: maff_revalpha.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -289,8 +289,8 @@ int	main(void)
 }</code></pre>
 
 
---------------------------------
-### 0 only_a
+
+# 0 only_a
 ARQUIVOS ESPERADOS: only_a.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -309,8 +309,8 @@ int	main(void)
 }</code></pre>
 
 
---------------------------------
-### 0 only_z
+
+# 0 only_z
 ARQUIVOS ESPERADOS: only_z.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -329,8 +329,8 @@ int	main(void)
 }</code></pre>
 
 
---------------------------------
-### 0 aff_z
+
+# 0 aff_z
 ARQUIVOS ESPERADOS: aff_z.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -375,8 +375,8 @@ int	main(int ac, char **av)
 }</code></pre>
 
 
---------------------------------
-### 1 ft_strcpy
+
+# 1 ft_strcpy
 ARQUIVOS ESPERADOS: ft_strcpy.c<br>
 FUNÇÕES PERMITIDAS: <br>
 
@@ -405,8 +405,8 @@ RESOLUÇÃO:<br>
 }</code></pre>
 
 
---------------------------------
-### 1 ft_strlen
+
+# 1 ft_strlen
 ARQUIVOS ESPERADOS: ft_strlen.c<br>
 FUNÇÕES PERMITIDAS: <br>
 
@@ -431,8 +431,8 @@ RESOLUÇÃO:<br>
 }</code></pre>
 
 
---------------------------------
-### 1 repeat_alpha
+
+# 1 repeat_alpha
 ARQUIVOS ESPERADOS: repeat_alpha.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -491,8 +491,8 @@ int	main(int ac, char **av)
 }</code></pre>
 
 
---------------------------------
-### 1 search_and_replace
+
+# 1 search_and_replace
 ARQUIVOS ESPERADOS: search_and_replace.c<br>
 FUNÇÕES PERMITIDAS: write, exit<br>
 
@@ -547,8 +547,8 @@ int main(int ac, char **av)
 }</code></pre>
 
 
---------------------------------
-### 1 ulstr
+
+# 1 ulstr
 ARQUIVOS ESPERADOS: ulstr.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -600,8 +600,8 @@ int	main(int argc, char *argv[])
 }</code></pre>
 
 
---------------------------------
-### 1 rot_13
+
+# 1 rot_13
 ARQUIVOS ESPERADOS: rot_13.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -656,8 +656,8 @@ int main(int argc, char **argv)
 }</code></pre>
 
 
---------------------------------
-### 1 first_word
+
+# 1 first_word
 ARQUIVOS ESPERADOS: first_word.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -701,8 +701,8 @@ int	main(int ac, char **av)
 }</code></pre>
 
 
---------------------------------
-### 1 ft_putstr
+
+# 1 ft_putstr
 ARQUIVOS ESPERADOS: ft_putstr.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -727,8 +727,8 @@ void	ft_putstr(char *str)
 }</code></pre>
 
 
---------------------------------
-### 1 ft_swap
+
+# 1 ft_swap
 ARQUIVOS ESPERADOS: ft_swap.c<br>
 FUNÇÕES PERMITIDAS: <br>
 
@@ -753,8 +753,8 @@ RESOLUÇÃO:<br>
 }</code></pre>
 
 
---------------------------------
-### 1 rev_print
+
+# 1 rev_print
 ARQUIVOS ESPERADOS: rev_print.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -794,8 +794,8 @@ int	main(int ac, char *av[])
 }</code></pre>
 
 
---------------------------------
-### 1 rotone
+
+# 1 rotone
 ARQUIVOS ESPERADOS: rotone.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -852,8 +852,8 @@ RESOLUÇÃO:<br>
 }</code></pre>
 
 
---------------------------------
-### 2 fizzbuzz
+
+# 2 fizzbuzz
 ARQUIVOS ESPERADOS: fizzbuzz.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -927,8 +927,8 @@ int main()
 }</code></pre>
 
 
---------------------------------
-### 2 ft_atoi
+
+# 2 ft_atoi
 ARQUIVOS ESPERADOS: ft_atoi.c<br>
 FUNÇÕES PERMITIDAS: None<br>
 
@@ -967,8 +967,8 @@ RESOLUÇÃO:<br>
 }</code></pre>
 
 
---------------------------------
-### 2 ft_strdup
+
+# 2 ft_strdup
 ARQUIVOS ESPERADOS: ft_strdup.c<br>
 FUNÇÕES PERMITIDAS: malloc<br>
 
@@ -983,8 +983,8 @@ char    *ft_strdup(char *src);
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 2 inter
+
+# 2 inter
 ARQUIVOS ESPERADOS: inter.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -1011,8 +1011,8 @@ $<br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 2 last_word
+
+# 2 last_word
 ARQUIVOS ESPERADOS: last_word.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -1042,8 +1042,8 @@ $><br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 2 reverse_bits
+
+# 2 reverse_bits
 ARQUIVOS ESPERADOS: reverse_bits.c<br>
 FUNÇÕES PERMITIDAS:<br>
 
@@ -1068,8 +1068,8 @@ _____________<br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 2 swap_bits
+
+# 2 swap_bits
 ARQUIVOS ESPERADOS: swap_bits.c<br>
 FUNÇÕES PERMITIDAS:<br>
 
@@ -1094,8 +1094,8 @@ _____________<br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 2 union
+
+# 2 union
 ARQUIVOS ESPERADOS: union.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -1126,8 +1126,8 @@ $><br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 2 alpha_mirror
+
+# 2 alpha_mirror
 ARQUIVOS ESPERADOS: alpha_mirror.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -1159,8 +1159,8 @@ $><br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 2 max
+
+# 2 max
 ARQUIVOS ESPERADOS: max.c<br>
 FUNÇÕES PERMITIDAS: <br>
 
@@ -1180,8 +1180,8 @@ If the array is empty, the function returns 0.
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 2 wdmatch
+
+# 2 wdmatch
 ARQUIVOS ESPERADOS: wdmatch.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -1210,8 +1210,8 @@ $<br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 2 do_op
+
+# 2 do_op
 ARQUIVOS ESPERADOS: *.c, *.h<br>
 FUNÇÕES PERMITIDAS: atoi, printf, write<br>
 
@@ -1241,8 +1241,8 @@ $<br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 2 print_bits
+
+# 2 print_bits
 ARQUIVOS ESPERADOS: print_bits.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -1261,8 +1261,8 @@ se você passar 2 para print_bits, ele imprimirá "00000010"
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 2 ft_strcmp
+
+# 2 ft_strcmp
 ARQUIVOS ESPERADOS: ft_strcmp.c<br>
 FUNÇÕES PERMITIDAS: <br>
 
@@ -1277,8 +1277,8 @@ int    ft_strcmp(char *s1, char *s2);
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 2 ft_strrev
+
+# 2 ft_strrev
 ARQUIVOS ESPERADOS: ft_strrev.c<br>
 FUNÇÕES PERMITIDAS: <br>
 
@@ -1296,8 +1296,8 @@ char    *ft_strrev(char *str);
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 2 is_power_of_2
+
+# 2 is_power_of_2
 ARQUIVOS ESPERADOS: is_power_of_2.c<br>
 FUNÇÕES PERMITIDAS: None<br>
 
@@ -1315,8 +1315,8 @@ int	    is_power_of_2(unsigned int n);
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 3 add_prime_sum
+
+# 3 add_prime_sum
 ARQUIVOS ESPERADOS: add_prime_sum.c<br>
 FUNÇÕES PERMITIDAS: write, exit<br>
 
@@ -1342,8 +1342,8 @@ $><br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 3 epur_str
+
+# 3 epur_str
 ARQUIVOS ESPERADOS: epur_str.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -1371,8 +1371,8 @@ $><br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 3 ft_list_size
+
+# 3 ft_list_size
 ARQUIVOS ESPERADOS: ft_list_size.c, ft_list.h<br>
 FUNÇÕES PERMITIDAS: <br>
 
@@ -1396,8 +1396,8 @@ typedef struct    s_list<br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 3 ft_rrange
+
+# 3 ft_rrange
 ARQUIVOS ESPERADOS: ft_rrange.c<br>
 FUNÇÕES PERMITIDAS: malloc<br>
 
@@ -1420,8 +1420,8 @@ EXEMPLOS:<br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 3 hidenp
+
+# 3 hidenp
 ARQUIVOS ESPERADOS: hidenp.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -1449,8 +1449,8 @@ $><br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 3 pgcd
+
+# 3 pgcd
 ARQUIVOS ESPERADOS: pgcd.c<br>
 FUNÇÕES PERMITIDAS: printf, atoi, malloc, free<br>
 
@@ -1479,8 +1479,8 @@ $<br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 3 print_hex
+
+# 3 print_hex
 ARQUIVOS ESPERADOS: print_hex.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -1505,8 +1505,8 @@ $<br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 3 rstr_capitalizer
+
+# 3 rstr_capitalizer
 ARQUIVOS ESPERADOS: rstr_capitalizer.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -1534,8 +1534,8 @@ $><br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 3 expand_str
+
+# 3 expand_str
 ARQUIVOS ESPERADOS: expand_str.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -1563,8 +1563,8 @@ $><br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 3 tab_mult
+
+# 3 tab_mult
 ARQUIVOS ESPERADOS: tab_mult.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -1607,8 +1607,8 @@ $><br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 3 ft_atoi_base
+
+# 3 ft_atoi_base
 ARQUIVOS ESPERADOS: ft_atoi_base.c<br>
 FUNÇÕES PERMITIDAS: None<br>
 
@@ -1630,8 +1630,8 @@ int	ft_atoi_base(const char *str, int str_base);
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 3 ft_range
+
+# 3 ft_range
 ARQUIVOS ESPERADOS: ft_range.c<br>
 FUNÇÕES PERMITIDAS: malloc<br>
 
@@ -1654,8 +1654,8 @@ EXEMPLOS:<br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 3 paramsum
+
+# 3 paramsum
 ARQUIVOS ESPERADOS: paramsum.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -1679,8 +1679,8 @@ $><br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 3 str_capitalizer
+
+# 3 str_capitalizer
 ARQUIVOS ESPERADOS: str_capitalizer.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -1708,8 +1708,8 @@ $><br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 3 lcm
+
+# 3 lcm
 ARQUIVOS ESPERADOS: lcm.c<br>
 FUNÇÕES PERMITIDAS:<br>
 
@@ -1739,8 +1739,8 @@ unsigned int    lcm(unsigned int a, unsigned int b);
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 4 fprime
+
+# 4 fprime
 ARQUIVOS ESPERADOS: fprime.c<br>
 FUNÇÕES PERMITIDAS: printf, atoi<br>
 
@@ -1777,8 +1777,8 @@ $<br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 4 ft_list_foreach
+
+# 4 ft_list_foreach
 ARQUIVOS ESPERADOS: ft_list_foreach.c, ft_list.h<br>
 FUNÇÕES PERMITIDAS: <br>
 
@@ -1806,8 +1806,8 @@ typedef struct    s_list<br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 4 ft_split
+
+# 4 ft_split
 ARQUIVOS ESPERADOS: ft_split.c<br>
 FUNÇÕES PERMITIDAS: malloc<br>
 
@@ -1825,8 +1825,8 @@ char	**ft_split(char *str);
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 4 rev_wstr
+
+# 4 rev_wstr
 ARQUIVOS ESPERADOS: rev_wstr.c<br>
 FUNÇÕES PERMITIDAS: write, malloc, free<br>
 
@@ -1856,8 +1856,8 @@ $><br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 4 ft_list_remove_if
+
+# 4 ft_list_remove_if
 ARQUIVOS ESPERADOS: ft_list_remove_if.c<br>
 FUNÇÕES PERMITIDAS: free<br>
 
@@ -1885,8 +1885,8 @@ $><br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 4 sort_int_tab
+
+# 4 sort_int_tab
 ARQUIVOS ESPERADOS: sort_int_tab.c<br>
 FUNÇÕES PERMITIDAS: <br>
 
@@ -1906,8 +1906,8 @@ Input is always coherent.
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 4 sort_list
+
+# 4 sort_list
 ARQUIVOS ESPERADOS: sort_list.c<br>
 FUNÇÕES PERMITIDAS: <br>
 
@@ -1938,8 +1938,8 @@ int ascending(int a, int b)<br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 4 ft_itoa
+
+# 4 ft_itoa
 ARQUIVOS ESPERADOS: ft_itoa.c<br>
 FUNÇÕES PERMITIDAS: malloc<br>
 
@@ -1955,8 +1955,8 @@ char	*ft_itoa(int nbr);
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 4 check_mate
+
+# 4 check_mate
 ARQUIVOS ESPERADOS: *.c, *.h<br>
 FUNÇÕES PERMITIDAS: write, malloc, free<br>
 
@@ -2001,8 +2001,8 @@ As they are only checking in one direction.<br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 4 rostring
+
+# 4 rostring
 ARQUIVOS ESPERADOS: rostring.c<br>
 FUNÇÕES PERMITIDAS: write, malloc, free<br>
 
@@ -2037,8 +2037,8 @@ $><br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 5 brainfuck
+
+# 5 brainfuck
 ARQUIVOS ESPERADOS: *.c, *.h<br>
 FUNÇÕES PERMITIDAS: write, malloc, free<br>
 
@@ -2076,8 +2076,8 @@ $<br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 5 print_memory
+
+# 5 print_memory
 ARQUIVOS ESPERADOS: print_memory.c<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -2110,8 +2110,8 @@ $> gcc -Wall -Wall -Werror main.c print_memory.c && ./a.out | cat -e<br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 5 ft_itoa_base
+
+# 5 ft_itoa_base
 ARQUIVOS ESPERADOS: ft_itoa_base.c<br>
 FUNÇÕES PERMITIDAS: malloc<br>
 
@@ -2133,8 +2133,8 @@ char	*ft_itoa_base(int value, int base);
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 5 brackets
+
+# 5 brackets
 ARQUIVOS ESPERADOS: *.c *.h<br>
 FUNÇÕES PERMITIDAS: write<br>
 
@@ -2165,8 +2165,8 @@ $><br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 5 rpn_calc
+
+# 5 rpn_calc
 ARQUIVOS ESPERADOS: *.c, *.h <br>
 FUNÇÕES PERMITIDAS: atoi, printf, write, malloc, free<br>
 
@@ -2215,8 +2215,8 @@ Error$<br>
 RESOLUÇÃO:<br>
 
 
---------------------------------
-### 5 options
+
+# 5 options
 ARQUIVOS ESPERADOS: *.c *.h<br>
 FUNÇÕES PERMITIDAS: write<br>
 
