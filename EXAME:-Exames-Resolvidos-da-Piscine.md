@@ -22,7 +22,8 @@ a$<br>
 
 
 RESOLUÇÃO:<br>
-<pre><code>#include &lt;unistd.h&gt;
+```C
+#include <unistd.h>
 
 int	main(int argc, char **argv)
 {
@@ -43,8 +44,8 @@ int	main(int argc, char **argv)
 		write(1, "a", 1);
 	write(1, "\n", 1);
 	return (0);
-}</code></pre>
-
+}
+```
 
 
 # 0 ft_countdown
@@ -63,7 +64,8 @@ $><br>
 
 
 RESOLUÇÃO:<br>
-<pre><code>#include &lt;unistd.h&gt;
+```C
+#include <unistd.h>
 
 int	main(void)
 {
@@ -77,8 +79,8 @@ int	main(void)
 	}
 	write(1, "\n", 1);
 	return (0);
-}</code></pre>
-
+}
+```
 
 
 # 0 ft_print_numbers
@@ -95,7 +97,8 @@ void	ft_print_numbers(void);
 
 
 RESOLUÇÃO:<br>
-<pre><code>#include &lt;unistd.h&gt;
+```C
+#include <unistd.h>
 
 void	ft_print_numbers(void)
 {
@@ -108,8 +111,8 @@ void	ft_print_numbers(void)
 		n++;
 	}
 	write(1, "\n", 1);
-}</code></pre>
-
+}
+```
 
 
 # 0 hello
@@ -130,14 +133,15 @@ $><br>
 
 
 RESOLUÇÃO:<br>
-<pre><code>#include &lt;unistd.h&gt;
+```C
+#include <unistd.h>
 
 int	main(void)
 {
 	write(1, "Hello World!\n", 13);
 	return (0);
-}</code></pre>
-
+}
+```
 
 
 # 0 maff_alpha
@@ -155,7 +159,8 @@ aBcDeFgHiJkLmNoPqRsTuVwXyZ$<br>
 
 
 RESOLUÇÃO:<br>
-<pre><code>#include &lt;unistd.h&gt;
+```C
+#include <unistd.h>
 
 void	ft_putchar(char c)
 {
@@ -177,8 +182,8 @@ int	main(void)
 	}
 	ft_putchar('\n');
 	return (0);
-}</code></pre>
-
+}
+```
 
 
 # 0 aff_first_param
@@ -202,7 +207,8 @@ $<br>
 
 
 RESOLUÇÃO:<br>
-<pre><code>#include &lt;unistd.h&gt;
+```C
+#include <unistd.h>
 
 int	main(int argc, char **argv)
 {
@@ -211,8 +217,8 @@ int	main(int argc, char **argv)
 			write(1, argv[1]++, 1);
 	write(1, "\n", 1);
 	return (0);
-}</code></pre>
-
+}
+```
 
 
 # 0 aff_last_param
@@ -236,7 +242,8 @@ $<br>
 
 
 RESOLUÇÃO:<br>
-<pre><code>#include &lt;unistd.h&gt;
+```C
+#include <unistd.h>
 
 int	main(int argc, char **argv)
 {
@@ -245,8 +252,8 @@ int	main(int argc, char **argv)
 			write(1, argv[argc - 1]++, 1);
 	write(1, "\n", 1);
 	return (0);
-}</code></pre>
-
+}
+```
 
 
 # 0 maff_revalpha
@@ -264,7 +271,8 @@ zYxWvUtSrQpOnMlKjIhGfEdCbA$<br>
 
 
 RESOLUÇÃO:<br>
-<pre><code>#include &lt;unistd.h&gt;
+```C
+#include <unistd.h>
 
 void	ft_putchar(char c)
 {
@@ -286,8 +294,8 @@ int	main(void)
 	}
 	write(1, "\n", 1);
 	return (0);
-}</code></pre>
-
+}
+```
 
 
 # 0 only_a
@@ -300,14 +308,15 @@ Escreva um programa que exiba um caractere 'a' na saída padrão.
 
 
 RESOLUÇÃO:<br>
-<pre><code>#include &lt;unistd.h&gt;
+```C
+#include <unistd.h>
 
 int	main(void)
 {
 	write(1, "a", 1);
 	return(0);
-}</code></pre>
-
+}
+```
 
 
 # 0 only_z
@@ -320,14 +329,15 @@ Escreva um programa que exiba um caractere 'z' na saída padrão.
 
 
 RESOLUÇÃO:<br>
-<pre><code>#include &lt;unistd.h&gt;
+```C
+#include <unistd.h>
 
 int	main(void)
 {
 	write(1, "z", 1);
 	return(0);
-}</code></pre>
-
+}
+```
 
 
 # 0 aff_z
@@ -351,7 +361,8 @@ z$<br>
 
 
 RESOLUÇÃO:<br>
-<pre><code>#include &lt;unistd.h&gt;
+```C
+#include <unistd.h>
 
 int	main(int ac, char **av)
 {
@@ -372,8 +383,8 @@ int	main(int ac, char **av)
 		write(1, "z", 1);
 	write(1, "\n", 1);
 	return (0);
-}</code></pre>
-
+}
+```
 
 
 # 1 ft_strcpy
@@ -390,7 +401,8 @@ char    *ft_strcpy(char *dest, char *src);
 
 
 RESOLUÇÃO:<br>
-<pre><code>char	*ft_strcpy(char *dest, char *src)
+```C
+char	*ft_strcpy(char *dest, char *src)
 {
 	int	i;
 
@@ -402,8 +414,8 @@ RESOLUÇÃO:<br>
 	}
 	dest[i] = '\0';
 	return (dest);
-}</code></pre>
-
+}
+```
 
 
 # 1 ft_strlen
@@ -420,7 +432,8 @@ int	ft_strlen(char *str);
 
 
 RESOLUÇÃO:<br>
-<pre><code>int	ft_strlen(char *str)
+```C
+int	ft_strlen(char *str)
 {
 	int	i;
 
@@ -428,8 +441,8 @@ RESOLUÇÃO:<br>
 	while (str[i])
 		i++;
 	return (i);
-}</code></pre>
-
+}
+```
 
 
 # 1 repeat_alpha
@@ -463,7 +476,8 @@ $><br>
 
 
 RESOLUÇÃO:<br>
-<pre><code>#include &lt;unistd.h&gt;
+```C
+#include <unistd.h>
 
 int	main(int ac, char **av)
 {
@@ -488,8 +502,8 @@ int	main(int ac, char **av)
 		}
 	write(1, "\n", 1);
 	return (0);
-}</code></pre>
-
+}
+```
 
 
 # 1 search_and_replace
@@ -521,7 +535,8 @@ eNcOre Un ExEmPle Pas Facile a Ecrire $<br>
 
 
 RESOLUÇÃO:<br>
-<pre><code>#include &lt;unistd.h&gt;
+```C
+#include <unistd.h>
 
 int main(int ac, char **av)
 {
@@ -544,8 +559,8 @@ int main(int ac, char **av)
     }
     write(1, "\n", 1);
     return (0);
-}</code></pre>
-
+}
+```
 
 
 # 1 ulstr
@@ -574,7 +589,8 @@ $<br>
 
 
 RESOLUÇÃO:<br>
-<pre><code>#include &lt;unistd.h&gt;
+```C
+#include <unistd.h>
 
 int	main(int argc, char *argv[])
 {
@@ -597,8 +613,8 @@ int	main(int argc, char *argv[])
 	}
 	write(1, "\n", 1);
 	return (0);
-}</code></pre>
-
+}
+```
 
 
 # 1 rot_13
@@ -632,7 +648,8 @@ $><br>
 
 
 RESOLUÇÃO:<br>
-<pre><code>#include &lt;unistd.h&gt;
+```C
+#include <unistd.h>
 
 int main(int argc, char **argv)
 {
@@ -653,8 +670,8 @@ int main(int argc, char **argv)
     }
     write(1, "\n", 1);
     return (0);
-}</code></pre>
-
+}
+```
 
 
 # 1 first_word
@@ -685,7 +702,8 @@ $><br>
 
 
 RESOLUÇÃO:<br>
-<pre><code>#include &lt;unistd.h&gt;
+```C
+#include <unistd.h>
 
 int	main(int ac, char **av)
 {
@@ -698,8 +716,8 @@ int	main(int ac, char **av)
 	}
 	write(1, "\n", 1);
 	return (0);
-}</code></pre>
-
+}
+```
 
 
 # 1 ft_putstr
@@ -718,14 +736,15 @@ void	ft_putstr(char *str);
 
 
 RESOLUÇÃO:<br>
-<pre><code>#include &lt;unistd.h&gt;
+```C
+#include <unistd.h>
 
 void	ft_putstr(char *str)
 {
 	while(*str)
 		write(1, str++, 1);
-}</code></pre>
-
+}
+```
 
 
 # 1 ft_swap
@@ -743,15 +762,16 @@ void	ft_swap(int *a, int *b);
 
 
 RESOLUÇÃO:<br>
-<pre><code>void	ft_swap(int *a, int *b)
+```C
+void	ft_swap(int *a, int *b)
 {
 	int	tmp;
 
 	tmp = *a;
 	*a = *b;
 	*b = tmp;
-}</code></pre>
-
+}
+```
 
 
 # 1 rev_print
@@ -775,7 +795,8 @@ $<br>
 
 
 RESOLUÇÃO:<br>
-<pre><code>#include &lt;unistd.h&gt;
+```C
+#include <unistd.h>
 
 int	main(int ac, char *av[])
 {
@@ -791,8 +812,8 @@ int	main(int ac, char *av[])
 	}
 	write(1, "\n", 1);
 	return (0);
-}</code></pre>
-
+}
+```
 
 
 # 1 rotone
@@ -826,7 +847,8 @@ $><br>
 
 
 RESOLUÇÃO:<br>
-<pre><code>int    main(int argc, char *argv[])
+```C
+int    main(int argc, char *argv[])
 {
 	int	i;
 	char	str;
@@ -849,8 +871,8 @@ RESOLUÇÃO:<br>
 	}
 	write(1, "\n", 1);
 	return (0);
-}</code></pre>
-
+}
+```
 
 
 # 2 fizzbuzz
@@ -894,7 +916,8 @@ $><br>
 
 
 RESOLUÇÃO:<br>
-<pre><code>#include &lt;unistd.h&gt;
+```C
+#include <unistd.h>
 
 void print(int nbr)
 {
@@ -924,8 +947,8 @@ int main()
         write(1, "\n", 1);
         nbr++;
     }
-}</code></pre>
-
+}
+```
 
 
 # 2 ft_atoi
@@ -945,7 +968,8 @@ int	ft_atoi(const char *str);
 
 RESOLUÇÃO:<br>
 
-<pre><code>int	ft_atoi(char *str)
+```C
+int	ft_atoi(char *str)
 {
 	int result;
 	int sign;
@@ -964,8 +988,8 @@ RESOLUÇÃO:<br>
 		str++;
 	}
 	return (sign * result);
-}</code></pre>
-
+}
+```
 
 
 # 2 ft_strdup
